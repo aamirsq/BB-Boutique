@@ -1,0 +1,6 @@
+{
+  "name": "Bahar Boutique",
+  "description": "Women's Pakistani and Indian inspired fashion boutique showcasing shalwar kameez, designer suits, kurtis, sarees, lehengas, dupattas, and bags with direct WhatsApp and Facebook inquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

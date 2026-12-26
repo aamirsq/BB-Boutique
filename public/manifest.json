@@ -1,0 +1,9 @@
+{
+  "name": "BB Boutique",
+  "short_name": "BB Boutique",
+  "description": "Women's Pakistani and Indian designer shalwar kameez, suits, sarees, lehengas, dupattas, and evening bags.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FAF8F5",
+  "theme_color": "#5B1C28"
+}
