@@ -2,7 +2,7 @@
 
 An elegant, mobile-friendly women’s fashion boutique showcase inspired by Pakistani and Indian styles. Customers browse collections (shalwar kameez, designer suits, kurtis, sarees, lehengas, dupattas, and bags) and connect directly through WhatsApp or Facebook. There is no online selling, checkout, payment processing, login, or secret keys in the browser.
 
-> **Important before publishing:** The included products are clearly labeled **demo examples** and prices are left blank (**"Contact for price"**). Contact links (WhatsApp, Facebook, Instagram, email, location, hours, and policies) use placeholders until you enter your own details.
+> **Important before publishing:** The included products are clearly labeled **demo examples** with no online selling or prices. Contact links (WhatsApp and Facebook) and the info line (location, hours, delivery, and damage policy) use placeholders until you enter your own details.
 
 ---
 
@@ -144,8 +144,9 @@ npm run build     # Create production build in dist/
 
 ### Option A: Using GitHub’s Website + Local Git
 
-1. **Create a new repository** on [GitHub](https://github.com/new):
-   - Choose **`geebatool`** as the repository name (gives you `https://aamirsq.github.io/geebatool/`), or create a GitHub organization/username named **`geebatool`** with a repo named **`bb`** (gives you `https://geebatool.github.io/bb/`).
+1. **Create a new repository** on [GitHub](https://github.com/new) under your **`https://github.com/gbatool`** account:
+   - Choose **`bb`** as the repository name. Under **`gbatool`**, this publishes to **`https://gbatool.github.io/bb/`**.
+   - *(Note: GitHub Pages always matches the account/organization name. To get **`https://geebatool.github.io/bb/`**, the GitHub username or organization itself would need to be named **`geebatool`** with a repo named **`bb`**.)*
    - Set visibility to **Public** (required for free GitHub Pages).
    - Do **not** initialize it with a README if you are pushing these files directly.
 2. **Push the project code** from your project folder:
@@ -154,7 +155,7 @@ npm run build     # Create production build in dist/
    git add .
    git commit -m "Initial BB Boutique website"
    git branch -M main
-   git remote add origin https://github.com/aamirsq/geebatool.git
+   git remote add origin https://github.com/gbatool/bb.git
    git push -u origin main
    ```
 3. **Enable GitHub Pages**:

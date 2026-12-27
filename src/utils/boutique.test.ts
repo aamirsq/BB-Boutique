@@ -150,23 +150,23 @@ test('parseHashRoute and buildProductShareUrl support deep GitHub Pages links', 
     buildProductShareUrl('emerald-suit', 'https://owner.github.io/bb-boutique/#/shop'),
     'https://owner.github.io/bb-boutique/#/product/emerald-suit'
   );
-  assert.equal(isValidExternalUrl('https://instagram.com/baharboutique'), true);
+  assert.equal(isValidExternalUrl('https://facebook.com/bbboutique'), true);
   assert.equal(isValidExternalUrl(''), false);
   assert.equal(isValidExternalUrl('javascript:alert(1)'), false);
 });
 
 test('share helpers generate valid WhatsApp, Facebook, and short site URLs', () => {
-  const siteUrl = getShareableSiteUrl('https://aamirsq.github.io/geebatool/#/shop?category=sarees');
-  assert.equal(siteUrl, 'https://aamirsq.github.io/geebatool/');
+  const siteUrl = getShareableSiteUrl('https://gbatool.github.io/bb/#/shop?category=sarees');
+  assert.equal(siteUrl, 'https://gbatool.github.io/bb/');
 
   const waShare = buildWhatsAppShareUrl('Check out BB Boutique', siteUrl);
   assert.ok(waShare.startsWith('https://wa.me/?text='));
   assert.ok(waShare.includes(encodeURIComponent('Check out BB Boutique')));
-  assert.ok(waShare.includes(encodeURIComponent('https://aamirsq.github.io/geebatool/')));
+  assert.ok(waShare.includes(encodeURIComponent('https://gbatool.github.io/bb/')));
 
-  const fbShare = buildFacebookShareUrl('https://aamirsq.github.io/geebatool/#/product/silk-suit');
+  const fbShare = buildFacebookShareUrl('https://gbatool.github.io/bb/#/product/silk-suit');
   assert.equal(
     fbShare,
-    `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent('https://aamirsq.github.io/geebatool/#/product/silk-suit')}`
+    `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent('https://gbatool.github.io/bb/#/product/silk-suit')}`
   );
 });
